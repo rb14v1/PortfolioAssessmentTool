@@ -1,0 +1,1 @@
+update discovery_configs set type='data_classification' where type='data_classification_rating';

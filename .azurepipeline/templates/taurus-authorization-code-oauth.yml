@@ -1,0 +1,11 @@
+
+     execution:
+     - scenario:
+         script: ./.azurepipeline/testcases/jmeter/cdt_api_authorization_code_grant_authentication_test_plan.jmx
+       concurrency: 1
+       iterations: 1
+       ramp-up: 1s
+     
+     reporting:
+     - module: junit-xml
+       filename: ./TEST-Taurus.xml

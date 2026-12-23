@@ -1,0 +1,60 @@
+# Relase pipeline
+trigger:
+  batch: false
+  branches:
+    include:
+    - production
+  paths:
+    exclude:
+    - readme.md
+
+variables:
+
+  # Azure Resource Manager connection created during pipeline creation
+  azureSubscription: 'Discovery-Tool-SC'
+
+  # Web app name
+  webAppName: 'cdtool-app-prd'
+
+  # Environment name
+  environmentName: 'cdtool-app-prd'
+
+  # Agent VM image name
+  vmImageName: 'ubuntu-latest'
+
+
+stages:
+
+  - stage: Deploy
+    displayName: Deploy to Prod
+    jobs:
+    - deployment: DeployLinuxWebApp
+      displayName: Deploy Linux Web App
+      environment: $(environmentName)
+      pool:
+        vmImage: $(vmImageName)
+      strategy:
+        runOnce:
+          deploy:
+           steps:
+            
+            - task: DownloadBuildArtifacts@0
+              inputs:
+                buildType: 'specific'
+                project: '971a25dc-1751-4ca4-a9ae-156ad35b92ce'
+                pipeline: '7'
+                buildVersionToDownload: 'latest'
+                downloadType: 'single'
+                artifactName: 'drop'
+                downloadPath: '$(System.ArtifactsDirectory)'
+
+            - task: AzureWebApp@1
+              displayName: 'Azure Web App Deploy'
+              inputs:
+                azureSubscription: $(azureSubscription)
+                appType: webAppLinux
+                appName: $(webAppName)
+                package: '$(System.ArtifactsDirectory)/**/*.?(war|jar)'
+
+
+            

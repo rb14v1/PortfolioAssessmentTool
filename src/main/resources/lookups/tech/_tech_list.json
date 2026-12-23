@@ -1,0 +1,219 @@
+[
+  {
+    "code": "alibaba-dragonwell",
+    "name": "Alibaba Dragonwell"
+  },
+  {
+    "code": "amazon-corretto",
+    "name": "Amazon Corretto"
+  },
+  {
+    "code": "apache-groovy",
+    "name": "Apache Groovy"
+  },
+  {
+    "code": "azul-zulu",
+    "name": "Azul Zulu"
+  },
+  {
+    "code": "eclipse-temurin",
+    "name": "Eclipse Temurin"
+  },
+  {
+    "code": "elixir",
+    "name": "Elixir"
+  },
+  {
+    "code": "go",
+    "name": "Go"
+  },
+  {
+    "code": "graalvm",
+    "name": "GraalVM"
+  },
+  {
+    "code": "java",
+    "name": "Java"
+  },
+  {
+    "code": "kotlin",
+    "name": "Kotlin"
+  },
+  {
+    "code": "microsoft-build-of-openjdk",
+    "name": "Microsoft Build of OpenJDK"
+  },
+  {
+    "code": "perl",
+    "name": "Perl"
+  },
+  {
+    "code": "php",
+    "name": "PHP"
+  },
+  {
+    "code": "powershell",
+    "name": "Microsoft PowerShell"
+  },
+  {
+    "code": "python",
+    "name": "Python"
+  },
+  {
+    "code": "ruby",
+    "name": "Ruby"
+  },
+  {
+    "code": "scala",
+    "name": "Scala"
+  },
+  {
+    "code": "visual-cobol",
+    "name": "Visual COBOL"
+  },
+  {
+    "code": "angular",
+    "name": "Angular"
+  },
+  {
+    "code": "ansible-core",
+    "name": "Ansible-core"
+  },
+  {
+    "code": "apache-airflow",
+    "name": "Apache Airflow"
+  },
+  {
+    "code": "apache-camel",
+    "name": "Apache Camel"
+  },
+  {
+    "code": "api-platform",
+    "name": "API Platform"
+  },
+  {
+    "code": "bootstrap",
+    "name": "Bootstrap"
+  },
+  {
+    "code": "cakephp",
+    "name": "CakePHP"
+  },
+  {
+    "code": "django",
+    "name": "Django"
+  },
+  {
+    "code": "dotnet",
+    "name": "Microsoft .NET"
+  },
+  {
+    "code": "dotnetfx",
+    "name": "Microsoft .NET Framework"
+  },
+  {
+    "code": "electron",
+    "name": "Electron"
+  },
+  {
+    "code": "emberjs",
+    "name": "Ember"
+  },
+  {
+    "code": "ffmpeg",
+    "name": "FFmpeg"
+  },
+  {
+    "code": "gorilla",
+    "name": "Gorilla Toolkit"
+  },
+  {
+    "code": "grails",
+    "name": "Grails Framework"
+  },
+  {
+    "code": "gstreamer",
+    "name": "GStreamer"
+  },
+  {
+    "code": "ionic",
+    "name": "Ionic Framework"
+  },
+  {
+    "code": "jquery",
+    "name": "jQuery"
+  },
+  {
+    "code": "laravel",
+    "name": "Laravel"
+  },
+  {
+    "code": "log4j",
+    "name": "Apache Log4j"
+  },
+  {
+    "code": "micronaut",
+    "name": "Micronaut Framework"
+  },
+  {
+    "code": "nodejs",
+    "name": "Node.js"
+  },
+  {
+    "code": "numpy",
+    "name": "NumPy"
+  },
+  {
+    "code": "nuxt",
+    "name": "Nuxt"
+  },
+  {
+    "code": "openssl",
+    "name": "OpenSSL"
+  },
+  {
+    "code": "qt",
+    "name": "Qt"
+  },
+  {
+    "code": "quarkus-framework",
+    "name": "Quarkus"
+  },
+  {
+    "code": "react",
+    "name": "React"
+  },
+  {
+    "code": "rails",
+    "name": "Ruby on Rails"
+  },
+  {
+    "code": "spring-boot",
+    "name": "Spring Boot"
+  },
+  {
+    "code": "spring-framework",
+    "name": "Spring Framework"
+  },
+  {
+    "code": "symfony",
+    "name": "Symfony"
+  },
+  {
+    "code": "twig",
+    "name": "Twig"
+  },
+  {
+    "code": "vue",
+    "name": "Vue"
+  },
+  {
+    "code": "vuetify",
+    "name": "Vuetify"
+  },
+  {
+    "code": "wagtail",
+    "name": "Wagtail"
+  }
+]
+

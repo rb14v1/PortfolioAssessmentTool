@@ -1,0 +1,31 @@
+--liquibase formatted sql
+
+--changeset pillaia:constraint_renames_missed
+--preconditions onFail:MARK_RAN, onError:MARK_RAN
+--precondition-sql-check expectedResult:1 SELECT COUNT(*) FROM information_schema.tables WHERE table_schema = 'public' AND table_name ='customer_configs'
+--comment:Renaming discovery to customer and other constraints
+alter table customer_configs rename constraint discovery_configs_pkey to customer_configs_pkey;
+alter table customers rename constraint discoveries_pkey to customers_pkey;
+alter table applications rename constraint applications_discovery_id_link to applications_customer_id_link;
+alter table infrastructures rename constraint infrastructures_discovery_id_link to infrastructures_customer_id_link;
+alter table components rename constraint components_discovery_id_link to components_customer_id_link;
+alter table dependencies rename constraint dependencies_discovery_id_link to dependencies_customer_id_link;
+alter table documents rename constraint documents_discovery_id_link to documents_customer_id_link;
+alter table customer_configs rename constraint discovery_configs_discovery_id_link to discovery_configs_customer_id_link;
+alter table carbon_footprint rename constraint carbon_footprint_discovery_id_link to carbon_footprint_customer_id_link;
+alter table data_centre rename constraint data_centre_discovery_id_link to data_centre_customer_id_link;
+alter table document_validation_messages rename constraint validation_errors_pkey to document_validation_messages_pkey;
+alter table document_validation_messages rename constraint validation_errors_document_id_link to document_validation_messages_document_id_link;
+
+--rollback alter table customer_configs rename constraint customer_configs_pkey to discovery_configs_pkey;
+--rollback alter table customers rename constraint customers_pkey to discoveries_pkey;
+--rollback alter table applications rename constraint applications_customer_id_link to applications_discovery_id_link;
+--rollback alter table infrastructures rename constraint infrastructures_customer_id_link to infrastructures_discovery_id_link;
+--rollback alter table components rename constraint components_customer_id_link to components_discovery_id_link;
+--rollback alter table dependencies rename constraint dependencies_customer_id_link to dependencies_discovery_id_link;
+--rollback alter table documents rename constraint documents_customer_id_link to documents_discovery_id_link;
+--rollback alter table customer_configs rename constraint discovery_configs_customer_id_link to discovery_configs_discovery_id_link;
+--rollback alter table carbon_footprint rename constraint carbon_footprint_customer_id_link to carbon_footprint_discovery_id_link;
+--rollback alter table data_centre rename constraint data_centre_customer_id_link to data_centre_discovery_id_link;
+--rollback alter table document_validation_messages rename constraint document_validation_messages_pkey to validation_errors_pkey;
+--rollback alter table document_validation_messages rename constraint document_validation_messages_document_id_link to validation_errors_document_id_link;

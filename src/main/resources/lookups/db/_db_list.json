@@ -1,0 +1,38 @@
+[
+  {
+    "code": "oracle-database",
+    "name": "Oracle"
+  },
+  {
+    "code": "mssqlserver",
+    "name": "Microsoft SQL Server"
+  },
+  {
+    "code": "postgresql",
+    "name": "PostgreSQL"
+  },
+  {
+    "code": "mysql",
+    "name": "MySQL"
+  },
+  {
+    "code": "mongodb",
+    "name": "MongoDB"
+  },
+  {
+    "code": "redis",
+    "name": "Redis"
+  },
+  {
+    "code": "neo4j",
+    "name": "Neo4j"
+  },
+  {
+    "code": "couchbase-server",
+    "name": "Couchbase"
+  },
+  {
+    "code": "apache-cassandra",
+    "name": "Apache Cassandra"
+  }
+]

@@ -1,0 +1,58 @@
+.auto-version-tag:
+  image: bash:latest
+
+  variables:
+    GIT_TOKEN_NAME: ""
+    GIT_TOKEN: ""    
+    VERSION_MAJOR: "0"    
+    VERSION_PRE_RELEASE: ""    
+    UPDATE_GOAL: "false"    
+    VERSION_LIVE: "false"   
+
+  before_script:
+    - command -v bash >/dev/null || (apk update && apk add bash)          
+    - command -v git >/dev/null || (apk update && apk add git)
+    - git config user.email "gitlab-ci-bot@version1.gitlab.com"
+    - git config user.name "GitLab-CI-Bot"
+    - echo $CI_PROJECT_PATH
+    - echo $CI_PROJECT_URL
+    - git_url=$(echo "$CI_PROJECT_URL" | sed 's#^http://##')
+    - git_url=$(echo "$CI_PROJECT_URL" | sed 's#^https://##')        
+    - git remote set-url origin "https://${GIT_TOKEN_NAME}:${GIT_TOKEN}@${git_url}"
+  script:        
+    - chmod +x ./.gitlab-ci/auto-version-tag.sh
+    - source ./.gitlab-ci/auto-version-tag.sh
+    
+    - version_parts=($(get_version_parts))  
+    - major="${version_parts[0]}"
+    - minor="${version_parts[1]}"
+    - patch="${version_parts[2]}"                                
+    
+    - version_tag="$major.$minor.$patch"    
+    - if [ -n "$VERSION_PRE_RELEASE" ]; then
+    -   version_tag="$version_tag-$VERSION_PRE_RELEASE"
+    - fi       
+    - echo $version_tag          
+    
+    - set_tag $version_tag
+    - if [[ $VERSION_LIVE == "true" ]]; then
+    -   set_tag "live" true
+    - fi
+
+    - if [[ $UPDATE_GOAL == "true" ]]; then        
+    -   if [[ "$CI_COMMIT_BRANCH" == "hotfix"* ]]; then    
+    -     patch=$((patch + 1))
+    -   else
+    -     patch=0              
+    -     if [[ "$VERSION_MAJOR" == "$major" ]]; then    
+    -       minor=$((minor + 1))
+    -     else
+    -       major="$VERSION_MAJOR"
+    -       minor=0    
+    -     fi             
+    -   fi
+
+    -   commit_new_goal_version "$major.$minor.$patch-goal"
+    -   exit 0
+    - fi
+    

@@ -1,0 +1,3758 @@
+{
+	"info": {
+		"_postman_id": "84c6f3ed-c14b-4f82-b2ff-83d2b5d5286e",
+		"name": "Portfolio Assessment Tool",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "application",
+			"item": [
+				{
+					"name": "bulk post",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "multipart/form-data",
+								"type": "text",
+								"disabled": true
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:8080/api/customers/:{customerId}/applications",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"applications"
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": "697"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get all application linked to customer",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "",
+								"value": "",
+								"type": "text",
+								"disabled": true
+							}
+						],
+						"url": {
+							"raw": "http://localhost:8080/api/customers/:{customerId}/applications/",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"applications",
+								""
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get all application linked to customer Dev",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "https://cdtool-app-dev.azurewebsites.net/api/customers/:{customerId}/applications",
+							"protocol": "https",
+							"host": [
+								"cdtool-app-dev",
+								"azurewebsites",
+								"net"
+							],
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"applications"
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get application linked to customer",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/customers/:{customerId}/applications",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"applications"
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get application linked to customer dev",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "https://cdtool-app-dev.azurewebsites.net/api/customers/:{customerId}/applications/:{applicationId}",
+							"protocol": "https",
+							"host": [
+								"cdtool-app-dev",
+								"azurewebsites",
+								"net"
+							],
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"applications",
+								":{applicationId}"
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								},
+								{
+									"key": "{applicationId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "all application linked to infra",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "https://cdtool-app-dev.azurewebsites.net/api/customers/:{customerId}/applications/linked-to-infrastructure?infrastructureId=645667",
+							"protocol": "https",
+							"host": [
+								"cdtool-app-dev",
+								"azurewebsites",
+								"net"
+							],
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"applications",
+								"linked-to-infrastructure"
+							],
+							"query": [
+								{
+									"key": "infrastructureId",
+									"value": "645667"
+								}
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "all application linked to infra Copy",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/customers/:{customerId}/applications/linked-to-infrastructure?infrastructureId=2990",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"applications",
+								"linked-to-infrastructure"
+							],
+							"query": [
+								{
+									"key": "infrastructureId",
+									"value": "2990"
+								}
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "all applications linked to component",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/customers/:{customerId}/applications?componentId=244",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"applications"
+							],
+							"query": [
+								{
+									"key": "componentId",
+									"value": "244"
+								}
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "all unlinked application for component",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/customers/:{customerId}/applications/unlinked-to-component?componentId=245",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"applications",
+								"unlinked-to-component"
+							],
+							"query": [
+								{
+									"key": "componentId",
+									"value": "245"
+								}
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "all unlinked application for infrastructure",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/customers/:{customerId}/applications/unlinked-to-infrastructure?infrastructureId=2991",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"applications",
+								"unlinked-to-infrastructure"
+							],
+							"query": [
+								{
+									"key": "infrastructureId",
+									"value": "2991"
+								}
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "all unlinked application for dependency",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/customers/:{customerId}/applications/unlinked-to-dependency?dependencyId=27",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"applications",
+								"unlinked-to-dependency"
+							],
+							"query": [
+								{
+									"key": "dependencyId",
+									"value": "27"
+								}
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "all linked application for dependency",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/customers/:{customerId}/applications/linked-to-dependency?dependencyId=27",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"applications",
+								"linked-to-dependency"
+							],
+							"query": [
+								{
+									"key": "dependencyId",
+									"value": "27"
+								}
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "all linked application for sub capability",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/customers/:{customerId}/applications/linked-to-subCapability?subCapabilityId=",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"applications",
+								"linked-to-subCapability"
+							],
+							"query": [
+								{
+									"key": "subCapabilityId",
+									"value": ""
+								}
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": ""
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "all unlinked application for sub capability",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/customers/:{customerId}/applications/unlinked-to-subCapability?subCapabilityId=",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"applications",
+								"unlinked-to-subCapability"
+							],
+							"query": [
+								{
+									"key": "subCapabilityId",
+									"value": ""
+								}
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": ""
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "delete application",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/customers/:{customerId}/applications/:{applicationId}",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"applications",
+								":{applicationId}"
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								},
+								{
+									"key": "{applicationId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "delete application - dev",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "https://cdtool-app-dev.azurewebsites.net/api/customers/:{customerId}/applications/:{applicationId}",
+							"protocol": "https",
+							"host": [
+								"cdtool-app-dev",
+								"azurewebsites",
+								"net"
+							],
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"applications",
+								":{applicationId}"
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								},
+								{
+									"key": "{applicationId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "update",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"typeOriginal\":\"Application_Type1\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:8080/api/customers/:{customerId}/applications/:{applicationId}",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"applications",
+								":{applicationId}"
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								},
+								{
+									"key": "{applicationId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "customer",
+			"item": [
+				{
+					"name": "get_all_counts",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "{{access_token}}",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/customers/:{customerId}/summary",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"summary"
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get_all_counts >>dev",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "https://cdtool-app-dev.azurewebsites.net/api/customers/:{customerId}/summary",
+							"protocol": "https",
+							"host": [
+								"cdtool-app-dev",
+								"azurewebsites",
+								"net"
+							],
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"summary"
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get all customers",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/customers",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"customers"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get all customers dev",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "https://cdtool-app-dev.azurewebsites.net/api/customers",
+							"protocol": "https",
+							"host": [
+								"cdtool-app-dev",
+								"azurewebsites",
+								"net"
+							],
+							"path": [
+								"api",
+								"customers"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get customer by id",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "http://localhost:8080/api/customers/:{customerId}?view=",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"customers",
+								":{customerId}"
+							],
+							"query": [
+								{
+									"key": "view",
+									"value": ""
+								}
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get customer by id dev",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "https://cdtool-app-dev.azurewebsites.net/api/customers/:{customerId}",
+							"protocol": "https",
+							"host": [
+								"cdtool-app-dev",
+								"azurewebsites",
+								"net"
+							],
+							"path": [
+								"api",
+								"customers",
+								":{customerId}"
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "create customer",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"comment\": \"new customer 13 created by Pradeep\",\r\n    \"clientName\": \"customer 13\",\r\n    \"clientShortname\": \"DISC13\",\r\n    \"department\": \"Developer\",\r\n    \"consultantName\": \"Pradeep\",\r\n    \"status\": \"New\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:8080/api/customers",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"customers"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "create customer dev",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"clientName\": \"James Bond\",\r\n  \"clientShortname\": \"JB\",\r\n  \"comment\": \"customer made from Bond\",\r\n  \"department\": \"Investiagtion engineer\",\r\n  \"status\": \"New disocvery\"\r\n }",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://cdtool-app-dev.azurewebsites.net/api/customers",
+							"protocol": "https",
+							"host": [
+								"cdtool-app-dev",
+								"azurewebsites",
+								"net"
+							],
+							"path": [
+								"api",
+								"customers"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "update customer",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"comment\": \"customer made from Ethan Hunt updated newly\",\r\n  \"department\": \"Automative engineer new\",\r\n  \"status\": \"updated disocvery new\"\r\n }",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:8080/api/customers/:{customerId}",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"customers",
+								":{customerId}"
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "delete customer",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/customers/:{customerId}",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"customers",
+								":{customerId}"
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "delete customer dev",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "https://cdtool-app-dev.azurewebsites.net/api/customers/:{customerId}",
+							"protocol": "https",
+							"host": [
+								"cdtool-app-dev",
+								"azurewebsites",
+								"net"
+							],
+							"path": [
+								"api",
+								"customers",
+								":{customerId}"
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Download file",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/octet-stream",
+								"type": "text"
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text",
+								"disabled": true
+							}
+						],
+						"url": {
+							"raw": "http://localhost:8080/api/customers/:{customerId}/download",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"download"
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Download file dev",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/octet-stream",
+								"type": "text"
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text",
+								"disabled": true
+							}
+						],
+						"url": {
+							"raw": "https://cdtool-app-dev.azurewebsites.net/api/customers/:{customerId}/download",
+							"protocol": "https",
+							"host": [
+								"cdtool-app-dev",
+								"azurewebsites",
+								"net"
+							],
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"download"
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "infrastructure",
+			"item": [
+				{
+					"name": "bulk post",
+					"protocolProfileBehavior": {
+						"disabledSystemHeaders": {
+							"content-type": true
+						}
+					},
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "[\r\n    {\r\n        \"actualMemoryUtilization\": \"0\",\r\n        \"actualProcessorUtilization\": \"0\",\r\n        \"actualStorageUtilization\": null,\r\n        \r\n        \"cloudReadinessIssues\": \"Amber\",\r\n        \"comments\": null,\r\n        \"cores\": \"2\",\r\n        \"description\": null,\r\n        \"customerId\": \"11\",\r\n        \"documentId\": \"109\",\r\n        \"endOfSupportDate\": null,\r\n        \"environment\": null,\r\n        \"externalRef\": null,\r\n        \"hostingLocation\": null,\r\n        \"hypervisor\": null,\r\n        \"inScope\": null,\r\n        \"infrastructureType\": null,\r\n        \"ipAddresses\": null,\r\n        \"macAddress\": null,\r\n        \"machineType\": null,\r\n        \"monthlyComputeCost\": \"29.69\",\r\n        \"monthlyStorageCost\": \"0\",\r\n        \"name\": \"TESTVIRTIIS265S\",\r\n        \"nicCount\": \"0\",\r\n        \"operatingSystem\": \"Microsoft Windows Server\",\r\n        \"operatingSystemVersion\": \"2012\",\r\n        \"ram\": \"16384\",\r\n        \"reasonOutOfScope\": null,\r\n        \"recommendedSize\": \"Standard_E2as_v5\",\r\n        \"serverOwner\": null,\r\n        \"serverType\": null,\r\n        \"storage\": null,\r\n        \"supportGroup\": null,\r\n        \"supportStatus\": null,\r\n        \"technicalOwner\": null,\r\n        \"tier1StorageCount\": null,\r\n        \"tier2StorageCount\": null,\r\n        \"tier3StorageCount\": null,\r\n        \"tier4StorageCount\": null,\r\n        \"usedRam\": \"0\",\r\n        \"usedStorage\": null,\r\n        \"v1Ref\": null,\r\n        \"vmHost\": \"TESTVIRTora049s.cld1.tld.int\"\r\n    },\r\n    {\r\n        \"actualMemoryUtilization\": \"0\",\r\n        \"actualProcessorUtilization\": \"0\",\r\n        \"actualStorageUtilization\": null,\r\n        \r\n        \"cloudReadinessIssues\": \"Amber\",\r\n        \"comments\": null,\r\n        \"cores\": \"4\",\r\n        \"description\": null,\r\n        \"customerId\": \"11\",\r\n        \"documentId\": \"109\",\r\n        \"endOfSupportDate\": null,\r\n        \"environment\": null,\r\n        \"externalRef\": null,\r\n        \"hostingLocation\": null,\r\n        \"hypervisor\": null,\r\n        \"inScope\": null,\r\n        \"infrastructureType\": null,\r\n        \"ipAddresses\": \"[10.0.22.75];\",\r\n        \"macAddress\": \"[00:00:56:a8:74:56];\",\r\n        \"machineType\": null,\r\n        \"monthlyComputeCost\": \"118.83\",\r\n        \"monthlyStorageCost\": \"99.41\",\r\n        \"name\": \"TESTVIRTSQL315S\",\r\n        \"nicCount\": \"1\",\r\n        \"operatingSystem\": \"Microsoft Windows Server\",\r\n        \"operatingSystemVersion\": \"2012-R2\",\r\n        \"ram\": \"46080\",\r\n        \"reasonOutOfScope\": null,\r\n        \"recommendedSize\": \"Standard_E8as_v5\",\r\n        \"serverOwner\": null,\r\n        \"serverType\": null,\r\n        \"storage\": null,\r\n        \"supportGroup\": null,\r\n        \"supportStatus\": null,\r\n        \"technicalOwner\": null,\r\n        \"tier1StorageCount\": null,\r\n        \"tier2StorageCount\": null,\r\n        \"tier3StorageCount\": null,\r\n        \"tier4StorageCount\": null,\r\n        \"usedRam\": \"0\",\r\n        \"usedStorage\": null,\r\n        \"v1Ref\": null,\r\n        \"vmHost\": \"TESTVIRTora049s.cld1.tld.int\"\r\n    },\r\n    {\r\n        \"actualMemoryUtilization\": \"0\",\r\n        \"actualProcessorUtilization\": \"0\",\r\n        \"actualStorageUtilization\": null,\r\n        \r\n        \"cloudReadinessIssues\": \"Green\",\r\n        \"comments\": null,\r\n        \"cores\": \"4\",\r\n        \"description\": null,\r\n        \"customerId\": \"11\",\r\n        \"documentId\": \"109\",\r\n        \"endOfSupportDate\": null,\r\n        \"environment\": null,\r\n        \"externalRef\": null,\r\n        \"hostingLocation\": null,\r\n        \"hypervisor\": null,\r\n        \"inScope\": null,\r\n        \"infrastructureType\": null,\r\n        \"ipAddresses\": \"[10.0.11.189];\",\r\n        \"macAddress\": \"[00:00:56:bc:4f:0d];\",\r\n        \"machineType\": null,\r\n        \"monthlyComputeCost\": \"44.92\",\r\n        \"monthlyStorageCost\": \"25.25\",\r\n        \"name\": \"TESTVIRTRHL034S\",\r\n        \"nicCount\": \"1\",\r\n        \"operatingSystem\": \"Red Hat Enterprise Linux\",\r\n        \"operatingSystemVersion\": \"7\",\r\n        \"ram\": \"16384\",\r\n        \"reasonOutOfScope\": null,\r\n        \"recommendedSize\": \"Standard_D4as_v5\",\r\n        \"serverOwner\": null,\r\n        \"serverType\": null,\r\n        \"storage\": null,\r\n        \"supportGroup\": null,\r\n        \"supportStatus\": null,\r\n        \"technicalOwner\": null,\r\n        \"tier1StorageCount\": null,\r\n        \"tier2StorageCount\": null,\r\n        \"tier3StorageCount\": null,\r\n        \"tier4StorageCount\": null,\r\n        \"usedRam\": \"0\",\r\n        \"usedStorage\": null,\r\n        \"v1Ref\": null,\r\n        \"vmHost\": \"TESTVIRTora049s.cld1.tld.int\"\r\n    }\r\n]",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:8080/api/customers/:{customerId}/infrastructures",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"infrastructures"
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "bulk post Dev",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "[\r\n    {\r\n        \"id\": \"438219\",\r\n        \"customerId\": \"431\",\r\n        \"auditInfo\": {\r\n            \"createdDate\": \"2022-11-18T10:23:43.5379016Z\",\r\n            \"createdBy\": \"cdtool-adf-dev\"\r\n        },\r\n        \"actualMemoryUtilization\": null,\r\n        \"actualProcessorUtilization\": null,\r\n        \"actualStorageUtilization\": null,\r\n        \"cloudReadiness\": null,\r\n        \"cloudReadinessIssues\": null,\r\n        \"cloudReadinessRag\": null,\r\n        \"comments\": null,\r\n        \"cores\": \"1\",\r\n        \"description\": null,\r\n        \"environmentOriginal\": \"PROD\",\r\n        \"externalRef\": \"30567\",\r\n        \"v1Ref\": \"A3\",\r\n        \"healthRag\": null,\r\n        \"hypervisor\": null,\r\n        \"infrastructureTypeOriginal\": \"Server\",\r\n        \"ipAddresses\": null,\r\n        \"macAddress\": null,\r\n        \"machineTypeOriginal\": \"Virtual\",\r\n        \"monthlyComputeCost\": null,\r\n        \"monthlyStorageCost\": null,\r\n        \"name\": \"sngpaxisvr01\",\r\n        \"nicCount\": null,\r\n        \"onPremiseLocationOriginal\": \"SGP - Singapore - Equinix SG3 - CoLo DC\",\r\n        \"operatingSystem\": \"Microsoft Windows Server 2012 R2 Standard\",\r\n        \"operatingSystemVersion\": \"2012\",\r\n        \"ram\": \"8\",\r\n        \"reasonOutOfScope\": null,\r\n        \"recommendedSize\": null,\r\n        \"scope\": null,\r\n        \"serverOwner\": null,\r\n        \"serverTypeOriginal\": \"Application Server\",\r\n        \"storage\": null,\r\n        \"supportGroup\": null,\r\n        \"supportStatusOriginal\": \"Extended\",\r\n        \"technicalOwner\": null,\r\n        \"tier1Storage\": null,\r\n        \"tier2Storage\": null,\r\n        \"tier3Storage\": null,\r\n        \"tier4Storage\": null,\r\n        \"vmHost\": null\r\n    }\r\n]",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://cdtool-app-dev.azurewebsites.net/api/customers/:{customerId}/infrastructures",
+							"protocol": "https",
+							"host": [
+								"cdtool-app-dev",
+								"azurewebsites",
+								"net"
+							],
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"infrastructures"
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get all infra linked to customer",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/customers/:{customerId}/infrastructures/",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"infrastructures",
+								""
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get all infra linked to customer",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/customers/:{customerId}/infrastructures",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"infrastructures"
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get infra linked to customer",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/customers/1/infrastructures/9846",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"customers",
+								"1",
+								"infrastructures",
+								"9846"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "all infra linked to application - dev",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "https://cdtool-app-dev.azurewebsites.net/api/customers/:{customerId}/infrastructures?applicationId=15448",
+							"protocol": "https",
+							"host": [
+								"cdtool-app-dev",
+								"azurewebsites",
+								"net"
+							],
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"infrastructures"
+							],
+							"query": [
+								{
+									"key": "applicationId",
+									"value": "15448"
+								}
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "all infra linked to application Copy",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/customers/:{customerId}/infrastructures/linked-to-application?applicationId=813",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"infrastructures",
+								"linked-to-application"
+							],
+							"query": [
+								{
+									"key": "applicationId",
+									"value": "813"
+								}
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "all infra linked to component",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/customers/:{customerId}/infrastructures/linked-to-component?componentId=246",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"infrastructures",
+								"linked-to-component"
+							],
+							"query": [
+								{
+									"key": "componentId",
+									"value": "246"
+								}
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "all infra unlinked to application",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/customers/:{customerId}/infrastructures/unlinked-to-application?applicationId=799",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"infrastructures",
+								"unlinked-to-application"
+							],
+							"query": [
+								{
+									"key": "applicationId",
+									"value": "799"
+								}
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "all infra unlinked to component",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/customers/:{customerId}/infrastructures/unlinked-to-component?componentId=244",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"infrastructures",
+								"unlinked-to-component"
+							],
+							"query": [
+								{
+									"key": "componentId",
+									"value": "244"
+								}
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "update infrastructure",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n      \"actualMemoryUtilization\":null,\r\n      \"actualProcessorUtilization\":null,\r\n      \"actualStorageUtilization\":null,\r\n      \"cloudReadiness\":\"Ready\",\r\n      \"cloudReadinessIssues\":\"Not applicable\",\r\n      \"comments\":null,\r\n      \"cores\":\"28\",\r\n      \"description\":null,\r\n      \"endOfExtendedSupportDate\":\"2027-01-12\",\r\n      \"environmentOriginal\":\"\",\r\n      \"externalRef\":\"\",\r\n      \"hypervisor\":null,\r\n      \"infrastructureTypeOriginal\":null,\r\n      \"ipAddresses\":\"[10.70.218.199];\",\r\n      \"macAddress\":null,\r\n      \"machineTypeOriginal\":null,\r\n      \"monthlyComputeCost\":null,\r\n      \"monthlyStorageCost\":null,\r\n      \"name\":\"Updated Infra 1\",\r\n      \"nicCount\":\"1\",\r\n      \"onPremiseLocationOriginal\":null,\r\n      \"operatingSystem\":\"Microsoft Windows Server 2016 or later (64-bit)\",\r\n      \"operatingSystemVersion\":null,\r\n      \"ram\":\"83968\",\r\n      \"reasonOutOfScope\":null,\r\n      \"recommendedSize\":null,\r\n      \"scope\":null,\r\n      \"serverOwner\":\"\",\r\n      \"serverTypeOriginal\":\"Application Server Updated\",\r\n      \"storageGb\":\"460\",\r\n      \"supportGroup\":\"\",\r\n      \"supportStatusOriginal\":null,\r\n      \"technicalOwner\":null,\r\n      \"tier1Storage\":1100,\r\n      \"tier2Storage\":121,\r\n      \"tier3Storage\":112,\r\n      \"tier4Storage\":141,\r\n      \"vmHost\":null\r\n   }",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:8080/api/customers/14/infrastructures/9848",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"customers",
+								"14",
+								"infrastructures",
+								"9848"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "delete infrastructure",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/customers/13/infrastructures/3051",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"customers",
+								"13",
+								"infrastructures",
+								"3051"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "dependency",
+			"item": [
+				{
+					"name": "bulk post",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "[\r\n    {\r\n        \"externalRef\": null,\r\n        \"v1Ref\": null,\r\n        \"comments\": null,\r\n        \"dependencyTechnologyOriginal\": null,\r\n        \"dependencyType\": null,\r\n        \"dependencyTypeOriginal\": \"Dependnecy 1\",\r\n        \"dependentOn\": \"app 1\",\r\n        \"direction\": null,\r\n        \"directionOriginal\": null,\r\n        \"frequency\": null,\r\n        \"via\": null,\r\n        \"volume\": null\r\n    }\r\n]",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:8080/api/customers/:{customerId}/dependencies",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"dependencies"
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get all dependency linked to customer",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/customers/:{customerId}/dependencies",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"dependencies"
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get all dependency linked to customer - dev",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "https://cdtool-app-dev.azurewebsites.net/api/customers/:{customerId}/dependencies",
+							"protocol": "https",
+							"host": [
+								"cdtool-app-dev",
+								"azurewebsites",
+								"net"
+							],
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"dependencies"
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get dependency",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/customers/:{customerId}/dependencies",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"dependencies"
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get dependency linked to customer",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/customers/1/dependencies/26",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"customers",
+								"1",
+								"dependencies",
+								"26"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "all dependency linked to application",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/customers/:{customerId}/linked-to-application?applicationId=2952",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"linked-to-application"
+							],
+							"query": [
+								{
+									"key": "applicationId",
+									"value": "2952"
+								}
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "all dependency linked to application - dev",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "https://cdtool-app-dev.azurewebsites.net/api/customers/:{customerId}/linked-to-application?applicationId=15938",
+							"protocol": "https",
+							"host": [
+								"cdtool-app-dev",
+								"azurewebsites",
+								"net"
+							],
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"linked-to-application"
+							],
+							"query": [
+								{
+									"key": "applicationId",
+									"value": "15938"
+								}
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "all dependency unlinked to application",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/customers/:{customerId}/dependencies/unlinked-to-application?applicationId=2953",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"dependencies",
+								"unlinked-to-application"
+							],
+							"query": [
+								{
+									"key": "applicationId",
+									"value": "2953"
+								}
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "update dependency",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"comments\": \"Updated Depeendecy reocord\",\r\n    \"directionOriginal\": \"technology 30\"\r\n  }",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:8080/api/customers/:{customerId}/dependencies/:{dependencyId}",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"dependencies",
+								":{dependencyId}"
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								},
+								{
+									"key": "{dependencyId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "delete dependency",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"comments\": \"Updated Depeendecy reocord\",\r\n    \"directionOriginal\": \"technology 30\"\r\n  }",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:8080/api/customers/:{customerId}/dependencies/:{dependencyId}",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"dependencies",
+								":{dependencyId}"
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								},
+								{
+									"key": "{dependencyId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "component",
+			"item": [
+				{
+					"name": "bulk post",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "[\r\n    {\r\n        \"componentName\": \"test\",\r\n        \"componentTypeOriginal\": \"Web Server\",\r\n        \"componentTechnologyOriginal\": \"\",\r\n        \"healthRag\": \"\",\r\n        \"cloudReadinessRag\": \"\",\r\n        \"clustered\": \"\",\r\n        \"comments\": \"\",\r\n        \"componentOptionUsed\": \"\",\r\n        \"databaseInstanceName\": \"\",\r\n        \"databaseName\": \"\",\r\n        \"databaseSize\": null,\r\n        \"description\": \"\",\r\n        \"endOfSupportDate\": \"26-MAY-2022\",\r\n        \"environmentOriginal\": \"Development\",\r\n        \"externalRef\": \"\",\r\n        \"isvName\": \"\",\r\n        \"serviceOwner\": \"\",\r\n        \"supportContact\": \"\",\r\n        \"supportStatusOriginal\": \"Mainstream\",\r\n        \"v1Ref\": \"A1\",\r\n        \"version\": \"\"\r\n    },\r\n    {\r\n        \"componentName\": \"test\",\r\n        \"componentTypeOriginal\": \"Web Server\",\r\n        \"componentTechnologyOriginal\": \"\",\r\n        \"healthRag\": \"\",\r\n        \"cloudReadinessRag\": \"\",\r\n        \"clustered\": \"\",\r\n        \"comments\": \"\",\r\n        \"componentOptionUsed\": \"\",\r\n        \"databaseInstanceName\": \"\",\r\n        \"databaseName\": \"\",\r\n        \"databaseSize\": null,\r\n        \"description\": \"\",\r\n        \"endOfSupportDate\": \"27-MAY-2022\",\r\n        \"environmentOriginal\": \"Development\",\r\n        \"externalRef\": \"\",\r\n        \"isvName\": \"\",\r\n        \"serviceOwner\": \"\",\r\n        \"supportContact\": \"\",\r\n        \"supportStatusOriginal\": \"Mainstream\",\r\n        \"v1Ref\": \"A1\",\r\n        \"version\": \"\"\r\n    },\r\n    {\r\n        \"componentName\": \"test\",\r\n        \"componentTypeOriginal\": \"Web Server\",\r\n        \"componentTechnologyOriginal\": \"\",\r\n        \"healthRag\": \"\",\r\n        \"cloudReadinessRag\": \"\",\r\n        \"clustered\": \"\",\r\n        \"comments\": \"\",\r\n        \"componentOptionUsed\": \"\",\r\n        \"databaseInstanceName\": \"\",\r\n        \"databaseName\": \"\",\r\n        \"databaseSize\": null,\r\n        \"description\": \"\",\r\n        \"endOfSupportDate\": \"28-MAY-2022\",\r\n        \"environmentOriginal\": \"Development\",\r\n        \"externalRef\": \"\",\r\n        \"isvName\": \"\",\r\n        \"serviceOwner\": \"\",\r\n        \"supportContact\": \"\",\r\n        \"supportStatusOriginal\": \"Mainstream\",\r\n        \"v1Ref\": \"A1\",\r\n        \"version\": \"\"\r\n    },\r\n    {\r\n        \"componentName\": \"test\",\r\n        \"componentTypeOriginal\": \"Web Server\",\r\n        \"componentTechnologyOriginal\": \"\",\r\n        \"healthRag\": \"\",\r\n        \"cloudReadinessRag\": \"\",\r\n        \"clustered\": \"\",\r\n        \"comments\": \"\",\r\n        \"componentOptionUsed\": \"\",\r\n        \"databaseInstanceName\": \"\",\r\n        \"databaseName\": \"\",\r\n        \"databaseSize\": null,\r\n        \"description\": \"\",\r\n        \"endOfSupportDate\": \"29-MAY-2022\",\r\n        \"environmentOriginal\": \"Development\",\r\n        \"externalRef\": \"\",\r\n        \"isvName\": \"\",\r\n        \"serviceOwner\": \"\",\r\n        \"supportContact\": \"\",\r\n        \"supportStatusOriginal\": \"Mainstream\",\r\n        \"v1Ref\": \"A1\",\r\n        \"version\": \"\"\r\n    },\r\n    {\r\n        \"componentName\": \"test\",\r\n        \"componentTypeOriginal\": \"Web Server\",\r\n        \"componentTechnologyOriginal\": \"\",\r\n        \"healthRag\": \"\",\r\n        \"cloudReadinessRag\": \"\",\r\n        \"clustered\": \"\",\r\n        \"comments\": \"\",\r\n        \"componentOptionUsed\": \"\",\r\n        \"databaseInstanceName\": \"\",\r\n        \"databaseName\": \"\",\r\n        \"databaseSize\": null,\r\n        \"description\": \"\",\r\n        \"endOfSupportDate\": \"30-MAY-2022\",\r\n        \"environmentOriginal\": \"Development\",\r\n        \"externalRef\": \"\",\r\n        \"isvName\": \"\",\r\n        \"serviceOwner\": \"\",\r\n        \"supportContact\": \"\",\r\n        \"supportStatusOriginal\": \"Mainstream\",\r\n        \"v1Ref\": \"A1\",\r\n        \"version\": \"\"\r\n    }\r\n]",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:8080/api/customers/:{customerId}/components",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"components"
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get all component linked to customer",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/customers/:{customerId}/components",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"components"
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get component",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/customers/:{customerId}/components",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"components"
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get component linked to customer",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/customers/:{customerId}/components/:{componentId}",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"components",
+								":{componentId}"
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								},
+								{
+									"key": "{componentId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "all component linked to application",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/customers/:{customerId}/components/linked-to-application?applicationId=2952",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"components",
+								"linked-to-application"
+							],
+							"query": [
+								{
+									"key": "applicationId",
+									"value": "2952"
+								}
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "all component linked to infra",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/customers/:{customerId}/components/linked-to-infrastructure?infrastructureId=2991",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"components",
+								"linked-to-infrastructure"
+							],
+							"query": [
+								{
+									"key": "infrastructureId",
+									"value": "2991"
+								}
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "all component unlinked to infra",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/customers/:{customerId}/components/unlinked-to-infrastructure?infrastructureId=2991",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"components",
+								"unlinked-to-infrastructure"
+							],
+							"query": [
+								{
+									"key": "infrastructureId",
+									"value": "2991"
+								}
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "all component unlinked to application",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/customers/:{customerId}/components/unlinked-to-application?applicationId=799",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"components",
+								"unlinked-to-application"
+							],
+							"query": [
+								{
+									"key": "applicationId",
+									"value": "799"
+								}
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "update component",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n        \"cloudReadinessRag\": \"testing\",\r\n        \"clustered\": \"string\",\r\n        \"comments\": \"string\",\r\n        \"componentName\": \"Testing patch Updated component\",\r\n        \"componentOptionUsed\": \"string\",\r\n        \"componentTechnologyOriginal\": \"original 4\",\r\n        \"componentType\": \"string\",\r\n        \"componentTypeOriginal\": \"original 3\",\r\n        \"databaseInstanceName\": \"string\",\r\n        \"databaseName\": \"string\",\r\n        \"databaseSize\": 121,\r\n        \"description\": \"string\",\r\n        \"environment\": \"string\",\r\n        \"environmentOriginal\": \"original 2\",\r\n        \"endOfSupportDate\": 1659435366160,\r\n        \"externalRef\": \"string\",\r\n        \"healthRag\": \"string\",\r\n        \"isvName\": \"string\",\r\n        \"serviceOwner\": \"string\",\r\n        \"supportContact\": \"string\",\r\n        \"supportStatus\": \"string\",\r\n        \"supportStatusOriginal\": \"original 1\",\r\n        \"version\": \"string\"\r\n    }",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:8080/api/customers/:{customerId}/components/:{componentId}",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"components",
+								":{componentId}"
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								},
+								{
+									"key": "{componentId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "delete component",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n        \"cloudReadinessRag\": \"testing\",\r\n        \"clustered\": \"string\",\r\n        \"comments\": \"string\",\r\n        \"componentName\": \"Testing patch Updated component\",\r\n        \"componentOptionUsed\": \"string\",\r\n        \"componentTechnologyOriginal\": \"original 4\",\r\n        \"componentType\": \"string\",\r\n        \"componentTypeOriginal\": \"original 3\",\r\n        \"databaseInstanceName\": \"string\",\r\n        \"databaseName\": \"string\",\r\n        \"databaseSize\": 121,\r\n        \"description\": \"string\",\r\n        \"environment\": \"string\",\r\n        \"environmentOriginal\": \"original 2\",\r\n        \"endOfSupportDate\": 1659435366160,\r\n        \"externalRef\": \"string\",\r\n        \"healthRag\": \"string\",\r\n        \"isvName\": \"string\",\r\n        \"serviceOwner\": \"string\",\r\n        \"supportContact\": \"string\",\r\n        \"supportStatus\": \"string\",\r\n        \"supportStatusOriginal\": \"original 1\",\r\n        \"version\": \"string\"\r\n    }",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:8080/api/customers/:{customerId}/components/:{componentId}",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"components",
+								":{componentId}"
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								},
+								{
+									"key": "{componentId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "CustomerConfig",
+			"item": [
+				{
+					"name": "get_default",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "{{access_token}}",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/customers/default/config",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"customers",
+								"default",
+								"config"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get_default >>new api",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/customers/default/configs",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"customers",
+								"default",
+								"configs"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get_default dev",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "{{access_token}}",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "https://cdtool-app-dev.azurewebsites.net/customers/default/config",
+							"protocol": "https",
+							"host": [
+								"cdtool-app-dev",
+								"azurewebsites",
+								"net"
+							],
+							"path": [
+								"customers",
+								"default",
+								"config"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get Copy",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "{{access_token}}",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/customers/:{customerId}/config",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"customers",
+								":{customerId}",
+								"config"
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get >> new api",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/customers/:{customerId}/configs",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"configs"
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get >> new api Copy >> dev",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "https://cdtool-app-dev.azurewebsites.net/api/customers/:{customerId}/configs",
+							"protocol": "https",
+							"host": [
+								"cdtool-app-dev",
+								"azurewebsites",
+								"net"
+							],
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"configs"
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get >> new api Copy >> sit",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "https://cdtool-app-sit.azurewebsites.net/api/customers/:{customerId}/configs",
+							"protocol": "https",
+							"host": [
+								"cdtool-app-sit",
+								"azurewebsites",
+								"net"
+							],
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"configs"
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "save customer config",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "[\r\n{\r\n        \"type\": \"access_method1\",\r\n        \"code\": \"active_directory\",\r\n        \"label\": \"Active Directory\",\r\n        \"editable\": \"NONE\"\r\n    },\t\r\n\t{\r\n        \"type\": \"access_method1\",\r\n        \"code\": \"form1\",\r\n        \"label\": \"Form1\",\r\n        \"editable\": \"NONE\"\r\n},{\r\n        \"type\": \"access_method1\",\r\n        \"code\": \"form\",\r\n        \"label\": \"Form\",\r\n        \"editable\": \"NONE\"\r\n}\r\n]",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:8080/api/customers/:{customerId}/configs",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"configs"
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "delete",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "[\r\n    2599,\r\n    2600,\r\n    2601\r\n]",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:8080/api/customers/:{customerId}/configs",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"configs"
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "delete - sit",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "[\r\n    842\r\n]",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://cdtool-app-sit.azurewebsites.net/api/customers/:{customerId}/configs",
+							"protocol": "https",
+							"host": [
+								"cdtool-app-sit",
+								"azurewebsites",
+								"net"
+							],
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"configs"
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Document",
+			"item": [
+				{
+					"name": "update status",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"documentStatus\":\"FAILURE\",\r\n    \"documentName\":\"1_1_customer_20220504131455352_20220721175417361.xlsx\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:8080/api/customers/:{customerId}/documents/status",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"documents",
+								"status"
+							],
+							"query": [
+								{
+									"key": "fileName",
+									"value": "1_customer_202205041314553.xsl",
+									"disabled": true
+								},
+								{
+									"key": "status",
+									"value": "SUCCESS",
+									"disabled": true
+								}
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "update dev",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"customerId\": \"423\",\r\n    \"documentStatus\": \"SUCCESS\",\r\n    \"documentName\": \"423_FNDN_customer_20221118094239575.xlsx\",\r\n    \"errorMessage\": \"Pipeline Name:Application-Infrastructures , Failed Reason=> Operation on target Copy excel data to json failed: ErrorCode=ExcelInvalidSheet,'Type=Microsoft.DataTransfer.Common.Shared.HybridDeliveryException,Message=The worksheet cannot be found by name:'Application-Infrastructures' or index:'-1' in excel file '261_TP ICAP Offline Master Inventory v0.1 JT_20221104171008915.xlsx'.,Source=Microsoft.DataTransfer.ClientLibrary,'\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://cdtool-app-dev.azurewebsites.net/api/customers/:{customerId}/documents/status",
+							"protocol": "https",
+							"host": [
+								"cdtool-app-dev",
+								"azurewebsites",
+								"net"
+							],
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"documents",
+								"status"
+							],
+							"query": [
+								{
+									"key": "fileName",
+									"value": "1_customer_202205041314553.xsl",
+									"disabled": true
+								},
+								{
+									"key": "status",
+									"value": "SUCCESS",
+									"disabled": true
+								}
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "update local",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n        \"customerId\": \"461\",\r\n        \"documentStatus\": \"SUCCESS\",\r\n        \"documentName\": \"3_61_DISC4_customer_20221123225009915.xlsx\",\r\n        \"adfErrorMessage\": \"Pipeline Name:Infrastructure , Failed Reason=> Operation on target Send to API failed: Failure happened on 'Sink' side. ErrorCode=RestCallFailedWithClientError,'Type=Microsoft.DataTransfer.Common.Shared.HybridDeliveryException,Message=Rest call failed with client error, status code 400 BadRequest, please check your activity settings.\\nRequest URL: https://cdtool-app-dev.azurewebsites.net/api/customers/461/infrastructures.\\nResponse: [{\\\"id\\\":2247,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I1\\\",\\\"recordId\\\":495425,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2249,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I2\\\",\\\"recordId\\\":495426,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2250,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I3\\\",\\\"recordId\\\":495427,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2252,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I4\\\",\\\"recordId\\\":495428,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2254,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I5\\\",\\\"recordId\\\":495429,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2256,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I6\\\",\\\"recordId\\\":495430,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2257,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I7\\\",\\\"recordId\\\":495431,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2258,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I8\\\",\\\"recordId\\\":495432,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2260,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I9\\\",\\\"recordId\\\":495433,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2261,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I10\\\",\\\"recordId\\\":495434,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2263,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I11\\\",\\\"recordId\\\":495435,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2266,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I12\\\",\\\"recordId\\\":495436,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2268,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I13\\\",\\\"recordId\\\":495437,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2269,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I14\\\",\\\"recordId\\\":495438,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2271,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I15\\\",\\\"recordId\\\":495439,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2272,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I16\\\",\\\"recordId\\\":495440,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2273,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I17\\\",\\\"recordId\\\":495441,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2275,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I18\\\",\\\"recordId\\\":495442,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2277,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I19\\\",\\\"recordId\\\":495443,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2279,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I20\\\",\\\"recordId\\\":495444,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2281,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I21\\\",\\\"recordId\\\":495445,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2284,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I22\\\",\\\"recordId\\\":495446,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2286,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I23\\\",\\\"recordId\\\":495447,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2288,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I24\\\",\\\"recordId\\\":495448,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2291,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I25\\\",\\\"recordId\\\":495449,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2293,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I26\\\",\\\"recordId\\\":495450,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2294,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I27\\\",\\\"recordId\\\":495451,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2296,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I28\\\",\\\"recordId\\\":495452,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2297,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I29\\\",\\\"recordId\\\":495453,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2300,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I30\\\",\\\"recordId\\\":495454,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2303,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I31\\\",\\\"recordId\\\":495455,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2306,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I32\\\",\\\"recordId\\\":495456,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2312,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I33\\\",\\\"recordId\\\":495457,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2314,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I34\\\",\\\"recordId\\\":495458,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2315,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I35\\\",\\\"recordId\\\":495459,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2317,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I36\\\",\\\"recordId\\\":495460,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2319,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I37\\\",\\\"recordId\\\":495461,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2322,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I38\\\",\\\"recordId\\\":495462,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2323,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I39\\\",\\\"recordId\\\":495463,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2324,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I40\\\",\\\"recordId\\\":495464,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2325,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I41\\\",\\\"recordId\\\":495465,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2326,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I42\\\",\\\"recordId\\\":495466,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2331,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I43\\\",\\\"recordId\\\":495467,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2335,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I44\\\",\\\"recordId\\\":495468,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2336,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I45\\\",\\\"recordId\\\":495469,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2337,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I46\\\",\\\"recordId\\\":495470,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2338,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I47\\\",\\\"recordId\\\":495471,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2339,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I48\\\",\\\"recordId\\\":495472,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2342,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I49\\\",\\\"recordId\\\":495473,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2348,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I50\\\",\\\"recordId\\\":495474,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2350,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I51\\\",\\\"recordId\\\":495475,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2352,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I52\\\",\\\"recordId\\\":495476,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2354,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I53\\\",\\\"recordId\\\":495477,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2356,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I54\\\",\\\"recordId\\\":495478,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2358,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I55\\\",\\\"recordId\\\":495479,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2360,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I56\\\",\\\"recordId\\\":495480,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2363,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I57\\\",\\\"recordId\\\":495481,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2365,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I58\\\",\\\"recordId\\\":495482,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2366,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I59\\\",\\\"recordId\\\":495483,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2368,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I60\\\",\\\"recordId\\\":495484,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2370,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I61\\\",\\\"recordId\\\":495485,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2372,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I62\\\",\\\"recordId\\\":495486,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2373,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I63\\\",\\\"recordId\\\":495487,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2374,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I64\\\",\\\"recordId\\\":495488,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2376,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I65\\\",\\\"recordId\\\":495489,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2379,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I66\\\",\\\"recordId\\\":495490,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2385,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I67\\\",\\\"recordId\\\":495491,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2387,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I68\\\",\\\"recordId\\\":495492,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2388,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I69\\\",\\\"recordId\\\":495493,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2389,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I70\\\",\\\"recordId\\\":495494,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2390,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I71\\\",\\\"recordId\\\":495495,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2391,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I72\\\",\\\"recordId\\\":495496,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2392,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I73\\\",\\\"recordId\\\":495497,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2395,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I74\\\",\\\"recordId\\\":495498,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2397,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I75\\\",\\\"recordId\\\":495499,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2399,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I76\\\",\\\"recordId\\\":495500,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2401,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I77\\\",\\\"recordId\\\":495501,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2403,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I78\\\",\\\"recordId\\\":495502,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2405,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I79\\\",\\\"recordId\\\":495503,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2407,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I80\\\",\\\"recordId\\\":495504,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2409,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I81\\\",\\\"recordId\\\":495505,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2410,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I82\\\",\\\"recordId\\\":495506,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2412,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I83\\\",\\\"recordId\\\":495507,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2413,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I84\\\",\\\"recordId\\\":495508,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2415,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I85\\\",\\\"recordId\\\":495509,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2417,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I86\\\",\\\"recordId\\\":495510,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2419,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I87\\\",\\\"recordId\\\":495511,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2421,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I88\\\",\\\"recordId\\\":495512,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2423,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I89\\\",\\\"recordId\\\":495513,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2425,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I90\\\",\\\"recordId\\\":495514,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2426,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I91\\\",\\\"recordId\\\":495515,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2429,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I92\\\",\\\"recordId\\\":495516,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2430,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I93\\\",\\\"recordId\\\":495517,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2432,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I94\\\",\\\"recordId\\\":495518,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2434,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I95\\\",\\\"recordId\\\":495519,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2437,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I96\\\",\\\"recordId\\\":495520,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2439,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I97\\\",\\\"recordId\\\":495521,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2441,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I98\\\",\\\"recordId\\\":495522,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2443,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I99\\\",\\\"recordId\\\":495523,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2445,\\\"sheetName\\\":\\\"Infrastructures\\\",\\\"columnName\\\":\\\"End of Extended Support Date\\\",\\\"fieldName\\\":\\\"endOfExtendedSupportDate\\\",\\\"v1Ref\\\":\\\"I100\\\",\\\"recordId\\\":495524,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461}],Source=Microsoft.DataTransfer.ClientLibrary,'Pipeline Name:Component , Failed Reason=> Operation on target Send to API failed: Failure happened on 'Sink' side. ErrorCode=RestCallFailedWithClientError,'Type=Microsoft.DataTransfer.Common.Shared.HybridDeliveryException,Message=Rest call failed with client error, status code 400 BadRequest, please check your activity settings.\\nRequest URL: https://cdtool-app-dev.azurewebsites.net/api/customers/461/components.\\nResponse: [{\\\"id\\\":2246,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C1\\\",\\\"recordId\\\":22540,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2248,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C2\\\",\\\"recordId\\\":22541,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2251,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C3\\\",\\\"recordId\\\":22542,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2253,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C4\\\",\\\"recordId\\\":22543,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2255,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C5\\\",\\\"recordId\\\":22544,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2259,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C6\\\",\\\"recordId\\\":22545,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2262,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C7\\\",\\\"recordId\\\":22546,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2264,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C8\\\",\\\"recordId\\\":22547,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2265,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C9\\\",\\\"recordId\\\":22548,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2267,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C10\\\",\\\"recordId\\\":22549,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2270,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C11\\\",\\\"recordId\\\":22550,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2274,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C12\\\",\\\"recordId\\\":22551,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2276,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C13\\\",\\\"recordId\\\":22552,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2278,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C14\\\",\\\"recordId\\\":22553,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2280,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C15\\\",\\\"recordId\\\":22554,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2282,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C16\\\",\\\"recordId\\\":22555,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2283,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C17\\\",\\\"recordId\\\":22556,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2285,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C18\\\",\\\"recordId\\\":22557,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2287,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C19\\\",\\\"recordId\\\":22558,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2289,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C20\\\",\\\"recordId\\\":22559,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2290,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C21\\\",\\\"recordId\\\":22560,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2292,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C22\\\",\\\"recordId\\\":22561,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2295,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C23\\\",\\\"recordId\\\":22562,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2298,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C24\\\",\\\"recordId\\\":22563,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2299,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C25\\\",\\\"recordId\\\":22564,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2301,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C26\\\",\\\"recordId\\\":22565,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2302,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C27\\\",\\\"recordId\\\":22566,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2304,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C28\\\",\\\"recordId\\\":22567,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2305,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C29\\\",\\\"recordId\\\":22568,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2307,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C30\\\",\\\"recordId\\\":22569,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2308,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C31\\\",\\\"recordId\\\":22570,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2309,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C32\\\",\\\"recordId\\\":22571,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2310,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C33\\\",\\\"recordId\\\":22572,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2311,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C34\\\",\\\"recordId\\\":22573,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2313,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C35\\\",\\\"recordId\\\":22574,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2316,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C36\\\",\\\"recordId\\\":22575,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2318,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C37\\\",\\\"recordId\\\":22576,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2320,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C38\\\",\\\"recordId\\\":22577,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2321,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C39\\\",\\\"recordId\\\":22578,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2327,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C40\\\",\\\"recordId\\\":22579,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2328,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C41\\\",\\\"recordId\\\":22580,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2329,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C42\\\",\\\"recordId\\\":22581,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2330,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C43\\\",\\\"recordId\\\":22582,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2332,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C44\\\",\\\"recordId\\\":22583,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2333,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C45\\\",\\\"recordId\\\":22584,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2334,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C46\\\",\\\"recordId\\\":22585,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2340,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C47\\\",\\\"recordId\\\":22586,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2341,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C48\\\",\\\"recordId\\\":22587,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2343,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C49\\\",\\\"recordId\\\":22588,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2344,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C50\\\",\\\"recordId\\\":22589,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2345,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C51\\\",\\\"recordId\\\":22590,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2346,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C52\\\",\\\"recordId\\\":22591,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2347,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C53\\\",\\\"recordId\\\":22592,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2349,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C54\\\",\\\"recordId\\\":22593,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2351,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C55\\\",\\\"recordId\\\":22594,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2353,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C56\\\",\\\"recordId\\\":22595,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2355,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C57\\\",\\\"recordId\\\":22596,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2357,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C58\\\",\\\"recordId\\\":22597,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2359,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C59\\\",\\\"recordId\\\":22598,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2361,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C60\\\",\\\"recordId\\\":22599,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2362,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C61\\\",\\\"recordId\\\":22600,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2364,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C62\\\",\\\"recordId\\\":22601,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2367,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C63\\\",\\\"recordId\\\":22602,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2369,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C64\\\",\\\"recordId\\\":22603,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2371,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C65\\\",\\\"recordId\\\":22604,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2375,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C66\\\",\\\"recordId\\\":22605,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2377,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C67\\\",\\\"recordId\\\":22606,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2378,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C68\\\",\\\"recordId\\\":22607,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2380,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C69\\\",\\\"recordId\\\":22608,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2381,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C70\\\",\\\"recordId\\\":22609,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2382,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C71\\\",\\\"recordId\\\":22610,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2383,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C72\\\",\\\"recordId\\\":22611,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2384,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C73\\\",\\\"recordId\\\":22612,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2386,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C74\\\",\\\"recordId\\\":22613,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2393,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C75\\\",\\\"recordId\\\":22614,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2394,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C76\\\",\\\"recordId\\\":22615,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2396,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C77\\\",\\\"recordId\\\":22616,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2398,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C78\\\",\\\"recordId\\\":22617,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2400,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C79\\\",\\\"recordId\\\":22618,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2402,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C80\\\",\\\"recordId\\\":22619,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2404,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C81\\\",\\\"recordId\\\":22620,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2406,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C82\\\",\\\"recordId\\\":22621,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2408,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C83\\\",\\\"recordId\\\":22622,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2411,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C84\\\",\\\"recordId\\\":22623,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2414,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C85\\\",\\\"recordId\\\":22624,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2416,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C86\\\",\\\"recordId\\\":22625,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2418,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C87\\\",\\\"recordId\\\":22626,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2420,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C88\\\",\\\"recordId\\\":22627,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2422,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C89\\\",\\\"recordId\\\":22628,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2424,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C90\\\",\\\"recordId\\\":22629,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2427,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C91\\\",\\\"recordId\\\":22630,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2428,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C92\\\",\\\"recordId\\\":22631,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2431,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C93\\\",\\\"recordId\\\":22632,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2433,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C94\\\",\\\"recordId\\\":22633,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2435,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C95\\\",\\\"recordId\\\":22634,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2436,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C96\\\",\\\"recordId\\\":22635,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2438,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C97\\\",\\\"recordId\\\":22636,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2440,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C98\\\",\\\"recordId\\\":22637,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2442,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C99\\\",\\\"recordId\\\":22638,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461},{\\\"id\\\":2444,\\\"sheetName\\\":\\\"Components\\\",\\\"columnName\\\":\\\"End Of Support Date\\\",\\\"fieldName\\\":\\\"endOfSupportDate\\\",\\\"v1Ref\\\":\\\"C100\\\",\\\"recordId\\\":22639,\\\"message\\\":\\\"Invalid date. Should be in format yyyy-MM-dd\\\",\\\"customerId\\\":461}],Source=Microsoft.DataTransfer.ClientLibrary,'\"\r\n    }",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:8080/api/customers/:{customerId}/documents/status",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"documents",
+								"status"
+							],
+							"query": [
+								{
+									"key": "fileName",
+									"value": "1_customer_202205041314553.xsl",
+									"disabled": true
+								},
+								{
+									"key": "status",
+									"value": "SUCCESS",
+									"disabled": true
+								}
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "upload",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "file",
+									"type": "file",
+									"src": "/C:/Users/MaiyaP/Downloads/TPIC1 - Master Inventory (1).xlsx"
+								}
+							],
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:8080/api/customers/:{customerId}/documents?fileType=customer-data",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"documents"
+							],
+							"query": [
+								{
+									"key": "fileName",
+									"value": "1_customer_202205041314553.xsl",
+									"disabled": true
+								},
+								{
+									"key": "status",
+									"value": "SUCCESS",
+									"disabled": true
+								},
+								{
+									"key": "clientShortName",
+									"value": "ESB",
+									"disabled": true
+								},
+								{
+									"key": "fileType",
+									"value": "customer-data"
+								}
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get document",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/customers/:{customerId}/documents",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"documents"
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get document dev",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "https://cdtool-app-dev.azurewebsites.net/api/customers/:{customerId}/documents",
+							"protocol": "https",
+							"host": [
+								"cdtool-app-dev",
+								"azurewebsites",
+								"net"
+							],
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"documents"
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Download template",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/octet-stream",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "http://localhost:8080/api/customers/:{customerId}/documents/download",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"documents",
+								"download"
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "download template",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/customers/:{customerId}/documents/download/template",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"documents",
+								"download",
+								"template"
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "download template - dev",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "https://cdtool-app-dev.azurewebsites.net/api/customers/:{customerId}/documents/customer-data-template",
+							"protocol": "https",
+							"host": [
+								"cdtool-app-dev",
+								"azurewebsites",
+								"net"
+							],
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"documents",
+								"customer-data-template"
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "App to Infra",
+			"item": [
+				{
+					"name": "linking api",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "[\r\n    {\r\n        \"applicationId\":815,\r\n        \"infrastructureId\":3050\r\n    },\r\n    {\r\n        \"applicationId\":816,\r\n        \"infrastructureId\":3050\r\n    },\r\n    {\r\n        \"applicationId\":815,\r\n        \"infrastructureId\":3049\r\n    },\r\n    {\r\n        \"applicationId\":816,\r\n        \"infrastructureId\":3049\r\n    }\r\n]",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://cdtool-app-dev.azurewebsites.net/api/customers/:{customerId}/applicationsToInfrastructures",
+							"protocol": "https",
+							"host": [
+								"cdtool-app-dev",
+								"azurewebsites",
+								"net"
+							],
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"applicationsToInfrastructures"
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "linking api local",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "[\r\n    {\r\n        \"applicationId\":null,\r\n        \"infrastructureId\":null\r\n    },\r\n    {\r\n        \"applicationId\":813,\r\n        \"infrastructureId\":3050\r\n    },\r\n    {\r\n        \"applicationId\":813,\r\n        \"infrastructureId\":3051\r\n    },\r\n    {\r\n        \"applicationId\":813,\r\n        \"infrastructureId\":3049\r\n    }\r\n]",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:8080/api/customers/13/applicationsToInfrastructures",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"customers",
+								"13",
+								"applicationsToInfrastructures"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Rules",
+			"item": [
+				{
+					"name": "Rules API",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "text"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:8080/api/customers/:{customerId}/rules",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"rules"
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Rules API dev",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"url": {
+							"raw": "https://cdtool-app-dev.azurewebsites.net/api/customers/:{customerId}/rules",
+							"protocol": "https",
+							"host": [
+								"cdtool-app-dev",
+								"azurewebsites",
+								"net"
+							],
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"rules"
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "App to component",
+			"item": [
+				{
+					"name": "app to component",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "[\r\n    {\r\n        \"applicationId\":null,\r\n        \"componentId\":244\r\n    },{\r\n        \"applicationId\":813,\r\n        \"componentId\":246,\r\n        \"description\":\"test 798 updated\"\r\n    },\r\n    {\r\n        \"applicationId\":812,\r\n        \"componentId\":246,\r\n        \"description\":\"newly added\"\r\n    },\r\n    {\r\n        \"applicationId\":813,\r\n        \"componentId\":247\r\n    },\r\n    {\r\n        \"applicationId\":812,\r\n        \"componentId\":247\r\n    }\r\n]",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:8080/api/customers/:{customerId}/applicationsToComponents",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"applicationsToComponents"
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Infra to component",
+			"item": [
+				{
+					"name": "infra to component",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "[\r\n    {\r\n        \"infrastructureId\":null,\r\n        \"componentId\":null\r\n    },{\r\n        \"infrastructureId\":3051,\r\n        \"componentId\":251,\r\n        \"description\": \"newly added 246\"\r\n    },{\r\n        \"infrastructureId\":3051,\r\n        \"componentId\":252\r\n    },{\r\n        \"infrastructureId\":3051,\r\n        \"componentId\":253,\r\n        \"description\": \"newly added 247\"\r\n    }\r\n]",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:8080/api/customers/:{customerId}/infrastructuresToComponents",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"infrastructuresToComponents"
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "infra to component dev",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "[\r\n    {\r\n        \"infrastructureId\":2966,\r\n        \"componentId\":235\r\n    },\r\n    {\r\n        \"infrastructureId\":2967,\r\n        \"componentId\":235\r\n    },\r\n    {\r\n        \"infrastructureId\":2968,\r\n        \"componentId\":234\r\n    },\r\n    {\r\n        \"infrastructureId\":2967,\r\n        \"componentId\":234\r\n    }\r\n]",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://cdtool-app-dev.azurewebsites.net/api/customers/:{customerId}/infrastructuresToComponents",
+							"protocol": "https",
+							"host": [
+								"cdtool-app-dev",
+								"azurewebsites",
+								"net"
+							],
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"infrastructuresToComponents"
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "AppToDep",
+			"item": [
+				{
+					"name": "linking api",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "[\r\n    {\r\n        \"applicationId\":null,\r\n        \"dependencyId\":null\r\n    },{\r\n        \"applicationId\":810,\r\n        \"dependencyId\":29\r\n    }\r\n]",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:8080/api/customers/:{customerId}/applications/dependencies",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"applications",
+								"dependencies"
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "linking api - dev",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "[\r\n    {\r\n        \"applicationId\":15938,\r\n        \"dependencyId\":25517\r\n    },\r\n    {\r\n        \"applicationId\":15938,\r\n        \"dependencyId\":25516\r\n    },\r\n    {\r\n        \"applicationId\":15938,\r\n        \"dependencyId\":25518\r\n    }\r\n]",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://cdtool-app-dev.azurewebsites.net/api/customers/:{customerId}/applications/dependencies",
+							"protocol": "https",
+							"host": [
+								"cdtool-app-dev",
+								"azurewebsites",
+								"net"
+							],
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"applications",
+								"dependencies"
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "swagger",
+			"item": [
+				{
+					"name": "api docs",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "https://cdtool-app-dev.azurewebsites.net/v3/api-docs",
+							"protocol": "https",
+							"host": [
+								"cdtool-app-dev",
+								"azurewebsites",
+								"net"
+							],
+							"path": [
+								"v3",
+								"api-docs"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "api docs Copy",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "https://cdtool-app-dev.azurewebsites.net/swagger-ui/#/",
+							"protocol": "https",
+							"host": [
+								"cdtool-app-dev",
+								"azurewebsites",
+								"net"
+							],
+							"path": [
+								"swagger-ui",
+								""
+							],
+							"hash": "/"
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Operating system",
+			"item": [
+				{
+					"name": "get Os values dev",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "https://cdtool-app-dev.azurewebsites.net/api/lookups/os",
+							"protocol": "https",
+							"host": [
+								"cdtool-app-dev",
+								"azurewebsites",
+								"net"
+							],
+							"path": [
+								"api",
+								"lookups",
+								"os"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get Os search dev",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "https://cdtool-app-dev.azurewebsites.net/api/lookups/os/search?osName=Nutanix AOS&osVersion=6.0",
+							"protocol": "https",
+							"host": [
+								"cdtool-app-dev",
+								"azurewebsites",
+								"net"
+							],
+							"path": [
+								"api",
+								"lookups",
+								"os",
+								"search"
+							],
+							"query": [
+								{
+									"key": "osName",
+									"value": "Nutanix AOS"
+								},
+								{
+									"key": "osVersion",
+									"value": "6.0"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get Os values based on code dev",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "https://cdtool-app-dev.azurewebsites.net/api/lookups/os/:{code}",
+							"protocol": "https",
+							"host": [
+								"cdtool-app-dev",
+								"azurewebsites",
+								"net"
+							],
+							"path": [
+								"api",
+								"lookups",
+								"os",
+								":{code}"
+							],
+							"variable": [
+								{
+									"key": "{code}",
+									"value": "photon"
+								}
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "ChangeLog",
+			"item": [
+				{
+					"name": "ChangeLog",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/customers/:{customerId}/documents/:{documentId}/changelogs",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"documents",
+								":{documentId}",
+								"changelogs"
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": ""
+								},
+								{
+									"key": "{documentId}",
+									"value": ""
+								}
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Business capabilities",
+			"item": [
+				{
+					"name": "get business capabilities",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/customers/:{customerId}/businesscapabilities",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"businesscapabilities"
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": ""
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "save business capabilities",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "text"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:8080/api/customers/:{customerId}/businesscapabilities",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"businesscapabilities"
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": "697"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get business capability",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/customers/:{customerId}/businesscapabilities/:{capabilityId}",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"businesscapabilities",
+								":{capabilityId}"
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								},
+								{
+									"key": "{capabilityId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Sub capabilities",
+			"item": [
+				{
+					"name": "get sub capabilities",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/customers/:{customerId}/businesscapabilities/:{capabilityId}/subcapabilities",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"businesscapabilities",
+								":{capabilityId}",
+								"subcapabilities"
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": ""
+								},
+								{
+									"key": "{capabilityId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get sub capability by id",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/customers/:{customerId}/businesscapabilities/:{capabilityId}/subcapabilities/:{subCapabilityId}",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"businesscapabilities",
+								":{capabilityId}",
+								"subcapabilities",
+								":{subCapabilityId}"
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": ""
+								},
+								{
+									"key": "{capabilityId}",
+									"value": null
+								},
+								{
+									"key": "{subCapabilityId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "save sub capabilities",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:8080/api/customers/:{customerId}/businesscapabilities/:{capabilityId}/subcapabilities",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"businesscapabilities",
+								":{capabilityId}",
+								"subcapabilities"
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": ""
+								},
+								{
+									"key": "{capabilityId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get sub capabilities for application",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/customers/:{customerId}/businesscapabilities/:{capabilityId}/subcapabilities/linked-to-application?applicationId=",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"businesscapabilities",
+								":{capabilityId}",
+								"subcapabilities",
+								"linked-to-application"
+							],
+							"query": [
+								{
+									"key": "applicationId",
+									"value": ""
+								}
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": ""
+								},
+								{
+									"key": "{capabilityId}",
+									"value": ""
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get unlinked sub capabilities for application",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/customers/:{customerId}/businesscapabilities/:{capabilityId}/subcapabilities/unlinked-to-application?applicationId=",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"businesscapabilities",
+								":{capabilityId}",
+								"subcapabilities",
+								"unlinked-to-application"
+							],
+							"query": [
+								{
+									"key": "applicationId",
+									"value": ""
+								}
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": ""
+								},
+								{
+									"key": "{capabilityId}",
+									"value": ""
+								}
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Sub Capability App",
+			"item": [
+				{
+					"name": "link API",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/customers/:{customerId}/businesscapabilities/:{capabilityId}/subcapabilitiesToApplications",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"customers",
+								":{customerId}",
+								"businesscapabilities",
+								":{capabilityId}",
+								"subcapabilitiesToApplications"
+							],
+							"variable": [
+								{
+									"key": "{customerId}",
+									"value": null
+								},
+								{
+									"key": "{capabilityId}",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	],
+	"auth": {
+		"type": "oauth2",
+		"oauth2": [
+			{
+				"key": "scope",
+				"value": "api://ca7b7bf7-1dd4-4ba5-aee4-6a32d6811b6f/AccessAsUser",
+				"type": "string"
+			},
+			{
+				"key": "clientId",
+				"value": "0d8423ce-0a4e-4448-8356-23368db8c250",
+				"type": "string"
+			},
+			{
+				"key": "accessTokenUrl",
+				"value": "https://login.microsoftonline.com/3e0088dc-0629-4ae6-aa8c-813e7a296f50/oauth2/v2.0/token",
+				"type": "string"
+			},
+			{
+				"key": "authUrl",
+				"value": "https://login.microsoftonline.com/3e0088dc-0629-4ae6-aa8c-813e7a296f50/oauth2/v2.0/authorize",
+				"type": "string"
+			},
+			{
+				"key": "useBrowser",
+				"value": true,
+				"type": "boolean"
+			},
+			{
+				"key": "redirect_uri",
+				"value": "",
+				"type": "string"
+			},
+			{
+				"key": "grant_type",
+				"value": "authorization_code_with_pkce",
+				"type": "string"
+			},
+			{
+				"key": "tokenName",
+				"value": "my token",
+				"type": "string"
+			},
+			{
+				"key": "addTokenTo",
+				"value": "header",
+				"type": "string"
+			}
+		]
+	},
+	"event": [
+		{
+			"listen": "prerequest",
+			"script": {
+				"type": "text/javascript",
+				"exec": [
+					""
+				]
+			}
+		},
+		{
+			"listen": "test",
+			"script": {
+				"type": "text/javascript",
+				"exec": [
+					""
+				]
+			}
+		}
+	],
+	"variable": [
+		{
+			"key": "auth_token",
+			"value": "",
+			"disabled": true
+		}
+	]
+}

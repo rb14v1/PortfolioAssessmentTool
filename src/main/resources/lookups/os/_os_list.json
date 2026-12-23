@@ -1,0 +1,20 @@
+[
+  {"code":"windows-server", "name": "Microsoft Windows Server"},
+  {"code":"windows", "name": "Microsoft Windows"},
+  {"code":"rhel", "name": "Red Hat Enterprise Linux"},
+  {"code":"oraclelinux", "name": "Oracle Linux"},
+  {"code":"centos", "name": "CentOS"},
+  {"code":"debian", "name": "Debian"},
+  {"code":"ubuntu", "name": "Ubuntu"},
+  {"code":"sles", "name": "SUSE Linux Enterprise Server"},
+  {"code":"opensuse", "name": "Open SUSE"},
+  {"code":"freebsd", "name": "FreeBSD"},
+  {"code":"openbsd", "name": "OpenBSD"},
+  {"code":"rocky-linux", "name": "Rocky Linux"},
+  {"code":"amazon-linux", "name": "Amazon Linux"},
+  {"code":"alpine", "name": "Alpine Linux"},
+  {"code":"photon", "name": "VMWare Photon"},
+  {"code":"nutanix-aos", "name": "Nutanix AOS"},
+  {"code":"esxi", "name": "ESXI"},
+  {"code":"otherlinux", "name": "Other Linux"}
+]

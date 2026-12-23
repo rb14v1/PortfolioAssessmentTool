@@ -1,0 +1,41 @@
+steps:
+- task: UsePythonVersion@0
+  displayName: 'Install Python 3.8'
+  inputs:
+    versionSpec: 3.8
+- task: PowerShell@2
+  displayName: 'Download the latest chrome driver'
+  inputs:
+    targetType: filePath
+    filePath: './.azurepipeline/scripts/InstallChromeDriver.ps1'
+    arguments: >
+      -ChromeDriverOutputPathWin "$(System.DefaultWorkingDirectory)/*/*/*/*/win32/chromedriver.exe"
+      -ChromeDriverOutputPathLinux "$(System.DefaultWorkingDirectory)/*/*/*/*/linux64/chromedriver"
+      -ChromeDriverOutputPathMac "$(System.DefaultWorkingDirectory)/*/*/*/*/mac64/chromedriver"
+- script: |
+   python -m pip install --upgrade pip setuptools wheel
+   python -m pip install bzt
+  displayName: 'Install Jmeter and Taurus'
+- script: |
+   bzt -o settings.artifacts-dir=taurus-output $(System.DefaultWorkingDirectory)/.azurepipeline/templates/taurus-authorization-code-oauth.yml
+   $(UserProfile)\.bzt\jmeter-taurus\5.4.3\bin\jmeter -Jjmeter.save.saveservice.assertion_results_failure_message=false -g $(System.DefaultWorkingDirectory)\taurus-output\kpi.jtl -o $(System.DefaultWorkingDirectory)/report -q /jmeter-bzt.properties
+  displayName: 'Run Jmeter test plan'
+- task: PowerShell@2
+  displayName: 'Generate JUnit report'
+  inputs:
+    targetType: filePath
+    filePath: './.azurepipeline/scripts/xml-to-xslt-script.ps1'
+    arguments: >
+      -xsltPath "./.azurepipeline/resources/jmeter-to-junit.xsl"
+      -inputXml "./Results/Result.xml"
+      -outputXml "./JmeterJunitReport.xml"
+- task: PublishBuildArtifacts@1
+  displayName: 'Publish Artifact'
+  inputs:
+    PathtoPublish: './report'
+    ArtifactName: 'Taurus report'
+- task: PublishTestResults@2
+  displayName: 'Publish Test Results'
+  inputs:
+    testResultsFiles: $(System.DefaultWorkingDirectory)/JmeterJunitReport.xml
+    testRunTitle: 'Performance tests'

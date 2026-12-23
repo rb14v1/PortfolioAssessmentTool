@@ -1,0 +1,136 @@
+default:
+  tags:
+    - docker-runner
+
+workflow:
+  rules:
+    - if: $CI_PIPELINE_SOURCE == 'merge_request_event'    
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
+    - if: $CI_COMMIT_BRANCH =~ /^hotfix/    
+
+image: maven:3-jdk-11
+
+stages:
+  - build
+  - deploy-dev
+  - deploy-sit
+  - deploy-prd
+
+include:  
+  - local: '.gitlab-ci/auto-version-tag.yml'  
+
+.default_rules:
+  rules:    
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH        
+
+.merge_rules:    
+  rules:    
+    - if: $CI_PIPELINE_SOURCE == 'merge_request_event'
+
+.hotfix_rules:
+  rules:     
+    - if: $CI_COMMIT_BRANCH =~ /^hotfix/
+      changes:
+        - "**/*"
+      when: manual
+
+merge-build:
+  stage: build
+  rules:
+    - !reference [.merge_rules, rules]
+  allow_failure: false    
+  script:        
+    - echo "Running maven build..."
+    - mvn clean install -B
+    - echo "Maven build complete."
+      
+
+maven-build-job:
+  stage: build
+  rules:    
+    - !reference [.default_rules, rules]
+    - !reference [.hotfix_rules, rules]
+  allow_failure: false    
+  script:
+    - mvn clean install -B
+  artifacts:
+    paths:
+      - ./target/*.jar
+
+deploy-dev-job:
+  rules:
+    - !reference [.default_rules, rules]
+  image: mcr.microsoft.com/azure-cli
+  stage: deploy-dev
+  allow_failure: false
+  dependencies:
+    - maven-build-job
+  environment:
+    name: "dev"
+  script:
+    - az login --service-principal --username "$DEV_AZURE_SP_ID" --password "$DEV_AZURE_SP_SECRET" --tenant "$DEV_AZURE_TENANT_ID"
+    - az account set --subscription "$DEV_AZURE_SUBSCRIPTION_ID"
+    - az webapp deploy --resource-group "$DEV_AZURE_RG" --name "$DEV_AZURE_APPSERVICE" --src-path ./target/*.jar --type jar
+
+deploy-sit-job:
+  rules:
+    - !reference [.default_rules, rules]
+    - !reference [.hotfix_rules, rules]
+  image: mcr.microsoft.com/azure-cli
+  stage: deploy-sit
+  dependencies:
+    - maven-build-job
+  when: manual
+  allow_failure: false   
+  environment:
+    name: "sit"
+  script:
+    - az login --service-principal --username "$SIT_AZURE_SP_ID" --password "$SIT_AZURE_SP_SECRET" --tenant "$SIT_AZURE_TENANT_ID"
+    - az account set --subscription "$SIT_AZURE_SUBSCRIPTION_ID"
+    - az webapp deploy --resource-group "$SIT_AZURE_RG" --name "$SIT_AZURE_APPSERVICE" --src-path ./target/*.jar --type jar    
+
+version-tag-sit:
+  stage: deploy-sit
+  rules:
+    - !reference [.default_rules, rules]    
+    - !reference [.hotfix_rules, rules]  
+  extends:
+    - .auto-version-tag  
+  variables:    
+    UPDATE_GOAL: "true"
+    VERSION_PRE_RELEASE: "sit"             
+  needs:
+    - job: deploy-sit-job
+  environment:
+    name: "sit" 
+
+deploy-prd-job:
+  rules:
+    - !reference [.default_rules, rules]
+    - !reference [.hotfix_rules, rules]
+  image: mcr.microsoft.com/azure-cli
+  stage: deploy-prd
+  dependencies:
+    - maven-build-job
+  when: manual
+  allow_failure: false    
+  environment:
+    name: "prd"
+  script:
+    - az login --service-principal --username "$PRD_AZURE_SP_ID" --password "$PRD_AZURE_SP_SECRET" --tenant "$PRD_AZURE_TENANT_ID"
+    - az account set --subscription "$PRD_AZURE_SUBSCRIPTION_ID"
+    - az webapp deploy --resource-group "$PRD_AZURE_RG" --name "$PRD_AZURE_APPSERVICE" --src-path ./target/*.jar --type jar       
+
+version-tag-prd:
+  stage: deploy-prd
+  rules:
+    - !reference [.default_rules, rules]
+    - !reference [.hotfix_rules, rules]
+  extends:
+    - .auto-version-tag  
+  variables:
+    VERSION_LIVE: "true"              
+  needs:
+    - job: deploy-prd-job
+  environment:
+    name: "prd"  

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog/1.9"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog/1.9
+        http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-1.9.xsd">
+
+    <!-- We add a new feature to the application that requires a database change, we can create a new changelog file,
+         add it to version control, and include it in the master changelog-->
+    <include file="db/changelog/changes/000-initial-db.sql"/>
+    <include file="db/changelog/changes/001-carbonCalculator-changelog.sql"/>
+    <include file="db/changelog/changes/002-update-data-classification-rating-config-type.sql"/>
+    <include file="db/changelog/changes/003-change-clustered-datatype-and-add-config.sql"/>
+    <include file="db/changelog/changes/004-update-infrastructure-application-table.sql"/>
+    <include file="db/changelog/changes/005-update-component-application-table.sql"/>
+    <include file="db/changelog/changes/006-update-component-infrastructure-table.sql"/>
+    <include file="db/changelog/changes/007-document-validation-messages.sql"/>
+    <include file="db/changelog/changes/008-drop-os-config.sql"/>
+    <include file="db/changelog/changes/009-add-targetCloud-column-under-discovery.sql"/>
+    <include file="db/changelog/changes/010-create-migration-tables.sql"/>
+    <include file="db/changelog/changes/011-change-discovery-to-customer.sql"/>
+    <include file="db/changelog/changes/012-change-discovery-customer-constraints.sql"/>
+    <include file="db/changelog/changes/013-add-status-to-migration-wave.sql"/>
+    <include file="db/changelog/changes/014-change-migration-wave-casing.sql"/>
+    <include file="db/changelog/changes/015-rename-cloud-readiness-to-health-rag.sql"/>
+    <include file="db/changelog/changes/016_remove_cloud_readiness_derived_column.sql"/>
+    <include file="db/changelog/changes/017-add-customer-changelog.sql"/>
+    <include file="db/changelog/changes/018-remove-unused-tables.sql"/>
+    <include file="db/changelog/changes/019-add-customer-to-projects.sql"/>
+    <include file="db/changelog/changes/020-alter-datacomplete-datatype.sql"/>
+    <include file="db/changelog/changes/021-create-business-capabilities-tables.sql"/>
+    <include file="db/changelog/changes/022-update-data-complete-column-name.sql"/>
+    <include file="db/changelog/changes/023-migration-record-status-history.sql"/>
+    <include file="db/changelog/changes/024-create-pat-features-table.sql"/>
+    <include file="db/changelog/changes/025-customer-users-table.sql"/>
+    <include file="db/changelog/changes/026-remove-environment-from-applications-table.sql"/>
+    <include file="db/changelog/changes/027-remove-technology_type-from-customer_configs-table.sql"/>
+    <include file="db/changelog/changes/028-create-primaryTechnologyHealthRagDerived-column-in-applications.sql"/>
+    <include file="db/changelog/changes/029-add-environment-column-in-applications-table.sql"/>
+    <include file="db/changelog/changes/030-update-sla-config-codes.sql"/>
+    <include file="db/changelog/changes/031-add-planning_status-column-in-migrations-table.sql"/>
+    <include file="db/changelog/changes/032-add-migration_pattern-column-in-infrastructures-table.sql"/>
+    <include file="db/changelog/changes/033-add-migration_pattern_derived-column-in-applications-table.sql"/>
+    <include file="db/changelog/changes/034-add-migration_pattern-column-in-components-table.sql"/>
+    <include file="db/changelog/changes/035-add-migration_status-and-health_rag-columns-in-sub_capabilities-table.sql"/>
+    <include file="db/changelog/changes/036-update-column-names-in-application-table.sql"/>
+    <include file="db/changelog/changes/037-add-migration_pattern_reconciliation_notes-column.sql"/>
+    <include file="db/changelog/changes/038-add-is_customer_admin-column-under-customer_users-table.sql"/>
+    <include file="db/changelog/changes/039-add-data_collection_date-column-under-documents-table.sql"/>
+    <include file="db/changelog/changes/040-add-server_utilization_date-columns-under-documents-table.sql"/>
+    <include file="db/changelog/changes/041-add-system_recommended_mapping-column-in-documents-table.sql"/>
+    <include file="db/changelog/changes/042-add-user_recommended_mapping-column-in-documents-table.sql"/>
+    <include file="db/changelog/changes/043-add-bespoke_etl_output-column-in-documents-table.sql"/>
+    <include file="db/changelog/changes/044-add-record_ref-column-in-document_validation_message-table.sql"/>
+    <include file="db/changelog/changes/045-create-technologies-table.sql"/>
+    <include file="db/changelog/changes/046-add-carbon-emissions-column-under-customers-table.sql"/>
+    <include file="db/changelog/changes/047-remove-primary-technology-related-columns-under-applications-table.sql"/>
+    <include file="db/changelog/changes/048-add-server_dependencies_data_collection-to-customers-table.sql"/>
+    <include file="db/changelog/changes/049-create-server_dependency-table.sql"/>
+    <include file="db/changelog/changes/050-add-id-column-in-server-dependency-table.sql"/>
+
+</databaseChangeLog>

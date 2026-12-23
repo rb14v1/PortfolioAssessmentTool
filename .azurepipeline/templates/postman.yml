@@ -1,0 +1,22 @@
+steps:
+- script: |
+   npm install -g newman-reporter-htmlextra
+  workingDirectory: '$(System.DefaultWorkingDirectory)'
+  displayName: 'Install Newman and Html reporter'
+
+- script: 'newman run $(System.DefaultWorkingDirectory)/.azurepipeline/testcases/postman/discovery-tool-postman-collection.json --reporters cli,junit,htmlextra --reporter-junit-export $(System.DefaultWorkingDirectory)/.azurepipeline/testcases/postman/Results/junitReport.xml --reporter-htmlextra-export $(System.DefaultWorkingDirectory)/.azurepipeline/testcases/postman/report/htmlReport.html --delay-request 5000'
+  workingDirectory: '$(System.DefaultWorkingDirectory)'
+  displayName: 'Run API Test'
+  continueOnError: true
+
+- task: PublishTestResults@2
+  displayName: 'Publish Test Results'
+  inputs:
+    testResultsFiles: '$(System.DefaultWorkingDirectory)/.azurepipeline/testcases/postman/Results/*.xml'
+    testRunTitle: 'API Tests'
+
+- task: PublishBuildArtifacts@1
+  displayName: 'Publish HTML Report'
+  inputs:
+    PathtoPublish: '$(System.DefaultWorkingDirectory)/.azurepipeline/testcases/postman/report'
+    ArtifactName: 'Report'
